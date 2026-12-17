@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078/bento14/pillow-alibi-accomplice/reward.svg)](https://make.fun/competitions/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
 
 Entry for the make.fun bounty
-[The Pillow's Alibi: One Funny Line](https://make.fun/competitions/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078).
+[The Pillow's Alibi: One Funny Line](https://make.fun/bounty/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)
+([competition page](https://make.fun/competitions/u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078)).
 
 ## The entry
 
