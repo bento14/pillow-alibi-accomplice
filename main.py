@@ -51,8 +51,8 @@ def gate_failures(text):
         failures.append(
             "entry is %d chars, over the %d-char gate" % (len(text), MAX_CHARS)
         )
-    if "\n" in text or "\r" in text:
-        failures.append("entry must be exactly one line")
+    if "\n" in text or "\r" in text or "\t" in text:
+        failures.append("entry must be exactly one line, with no tabs")
     try:
         text.encode("utf-8")
     except UnicodeEncodeError:
